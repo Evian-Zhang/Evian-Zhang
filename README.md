@@ -96,8 +96,8 @@ My e-mail is [evianzhang1999@163.com](mailto:evianzhang1999@163.com) (or [evianz
 ![KFC](https://img.shields.io/badge/-KFC-000?logo=kfc)
 ![Burger King](https://img.shields.io/badge/-Burger%20King-000?logo=burgerking)
 
-![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/master/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/master/generated/overview.svg#gh-light-mode-only)
+![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/generated/overview.svg#gh-dark-mode-only)
+![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/generated/overview.svg#gh-light-mode-only)
 
-![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/master/generated/languages.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/master/generated/languages.svg#gh-light-mode-only)
+![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/generated/languages.svg#gh-dark-mode-only)
+![](https://raw.githubusercontent.com/Evian-Zhang/github-stats/generated/languages.svg#gh-light-mode-only)
